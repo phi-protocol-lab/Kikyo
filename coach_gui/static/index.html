@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>棋響 (Kikyo) — 対話型・将棋検討室</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">☗</span>
+      <span class="brand-title">棋響</span>
+      <span class="brand-sub">Kikyo — 対話型・将棋検討室</span>
+      <span id="meta-badge" class="meta-badge hidden"></span>
+    </div>
+    <div class="topbar-actions">
+      <label class="btn btn-secondary file-label" title="KIFファイルを選択 (または盤面へドラッグ＆ドロップ)">
+        KIF読込
+        <input id="kif-file-input" type="file" accept=".kif,.kifu,.txt" hidden />
+      </label>
+      <button id="btn-kif-paste" class="btn btn-secondary" type="button">KIF貼付</button>
+      <button id="btn-sfen-modal" class="btn btn-secondary" type="button">SFEN</button>
+      <button id="btn-reset" class="btn btn-secondary" type="button">初期局面</button>
+      <button id="btn-flip" class="btn btn-secondary" type="button">盤面反転</button>
+      <button id="btn-terms-modal" class="btn btn-secondary" type="button">利用規約</button>
+      <button id="btn-engine-modal" class="btn btn-status" type="button">
+        <span id="engine-dot" class="dot dot-off"></span>
+        <span id="engine-label">USI未接続</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="drop-zone" class="workspace">
+    <!-- 左ペイン: 評価バー・将棋盤・操作コントロール -->
+    <section class="pane-left">
+      <!-- 評価値バー -->
+      <div class="eval-bar-wrap">
+        <div class="eval-header">
+          <span id="eval-sente-label" class="eval-side">▲先手</span>
+          <span id="eval-score-text" class="eval-score">互角 (0)</span>
+          <span id="eval-gote-label" class="eval-side">△後手</span>
+        </div>
+        <div class="eval-bar-track">
+          <div id="eval-bar-fill" class="eval-bar-fill" style="width: 50%"></div>
+          <div class="eval-bar-center"></div>
+        </div>
+      </div>
+
+      <!-- 盤面＋持ち駒エリア -->
+      <div class="board-stage">
+        <div class="hand-panel hand-top" id="hand-top">
+          <div class="hand-title" id="hand-top-title">△ 後手 持駒</div>
+          <div class="hand-pieces" id="hand-top-pieces"></div>
+        </div>
+
+        <div class="board-wrapper">
+          <div class="file-labels" id="file-labels"></div>
+          <div class="board-row-wrap">
+            <div class="board-container" id="board-container">
+              <div class="shogi-board" id="shogi-board"></div>
+              <svg class="arrow-overlay" id="arrow-overlay" viewBox="0 0 900 900" preserveAspectRatio="none"></svg>
+              <div id="promote-popup" class="promote-popup hidden">
+                <button id="btn-prom-yes" class="btn btn-primary" type="button">成る</button>
+                <button id="btn-prom-no" class="btn btn-secondary" type="button">不成</button>
+              </div>
+            </div>
+            <div class="rank-labels" id="rank-labels"></div>
+          </div>
+        </div>
+
+        <div class="hand-panel hand-bottom" id="hand-bottom">
+          <div class="hand-title" id="hand-bottom-title">▲ 先手 持駒</div>
+          <div class="hand-pieces" id="hand-bottom-pieces"></div>
+        </div>
+      </div>
+
+      <!-- 操作コントロール -->
+      <div class="controls-card">
+        <div class="nav-row">
+          <button id="btn-first" class="btn btn-icon" title="初手へ (Home)">|&lt;</button>
+          <button id="btn-prev" class="btn btn-icon" title="1手戻る (←)">&lt;</button>
+          <input id="ply-slider" type="range" min="0" max="0" value="0" class="ply-slider" />
+          <span id="ply-display" class="ply-display">0手目</span>
+          <button id="btn-next" class="btn btn-icon" title="1手進む (→)">&gt;</button>
+          <button id="btn-last" class="btn btn-icon" title="最終手へ (End)">&gt;|</button>
+          <button id="btn-back-mainline" class="btn btn-warn hidden" type="button">本譜へ戻る</button>
+        </div>
+
+        <div class="action-row">
+          <button id="btn-analyze" class="btn btn-primary" type="button">局面解析 (Analyze)</button>
+          <button id="btn-what-if" class="btn btn-accent" type="button">変化を比較 (What-If)</button>
+          <button id="btn-review" class="btn btn-review" type="button">1局感想戦 (Review)</button>
+          <label class="toggle-inline">
+            <input id="chk-arrows" type="checkbox" checked />
+            <span>推奨矢印</span>
+          </label>
+          <label class="toggle-inline" title="USIの読み筋(PV)内にあるFloodgate高共鳴手筋を1行ハイライト">
+            <input id="chk-resonance" type="checkbox" checked />
+            <span>PV共鳴</span>
+          </label>
+          <select id="movetime-select" class="select-sm" title="1局面あたりのUSI探索時間">
+            <option value="300">0.3秒</option>
+            <option value="500" selected>0.5秒</option>
+            <option value="1000">1.0秒</option>
+            <option value="2000">2.0秒</option>
+            <option value="3000">3.0秒</option>
+            <option value="5000">5.0秒</option>
+          </select>
+          <div id="inline-status" class="inline-status" role="status" aria-live="polite">
+            <span id="inline-spinner" class="spinner hidden"></span>
+            <span id="inline-status-text">待機中</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 中ペイン: MultiPV候補手(ピン留め＆PVステップバー)・研究タブ -->
+    <section class="pane-mid">
+      <!-- 候補手サマリー -->
+      <div class="candidates-card">
+        <div class="card-head">
+          <div class="card-head-left">
+            <span>MultiPV 候補手</span>
+            <span id="pin-eval-badge" class="pin-eval-badge hidden"></span>
+          </div>
+          <div class="card-head-right">
+            <button id="btn-pin-jump-base" class="btn btn-secondary btn-xs hidden" type="button">基準局面へ戻る</button>
+            <button id="btn-pin-reanalyze" class="btn btn-secondary btn-xs hidden" type="button">現在局面を再解析</button>
+            <span id="status-banner" class="status-banner"></span>
+          </div>
+        </div>
+        <div id="pv-step-bar" class="pv-step-bar hidden">
+          <div class="pv-step-head">
+            <span id="pv-step-title" class="pv-step-title">追跡中の読み筋</span>
+            <span id="pv-step-progress" class="pv-step-progress"></span>
+            <button id="btn-pv-track-clear" class="btn btn-secondary btn-xs" type="button" title="読み筋ステップ表示を閉じる">✕</button>
+          </div>
+          <div id="pv-step-chips" class="pv-step-chips"></div>
+        </div>
+        <div id="candidates-list" class="candidates-list">
+          <div class="empty-note">「局面解析」を押すと上位候補手と読み筋(PV)を表示します。</div>
+        </div>
+      </div>
+
+      <!-- 研究タブ (評価値グラフ / 分岐ツリー / 1局ハイライト) -->
+      <div class="study-tabs-card">
+        <div class="tab-bar">
+          <button class="tab-btn active" data-tab="graph" type="button">評価値推移グラフ</button>
+          <button class="tab-btn" data-tab="tree" type="button">分岐ツリー</button>
+          <button class="tab-btn" data-tab="highlights" type="button">1局ハイライト <span id="hl-count" class="badge">0</span></button>
+        </div>
+        <div id="tab-graph" class="tab-panel active">
+          <div class="graph-wrap">
+            <svg id="eval-graph-svg" class="eval-graph-svg" viewBox="0 0 600 150" preserveAspectRatio="none"></svg>
+          </div>
+          <div class="graph-hint">グラフ上の点をクリックすると該当手数へジャンプします（赤点: 評価値急変）</div>
+        </div>
+        <div id="tab-tree" class="tab-panel">
+          <div id="branch-tree-view" class="branch-tree-view"></div>
+        </div>
+        <div id="tab-highlights" class="tab-panel">
+          <div id="highlights-list" class="highlights-list">
+            <div class="empty-note">KIFを読み込んで「1局感想戦 (Review)」を押すと、勝敗を分けた急変ポイント TOP N を抽出します。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 右ペイン: AI検討室チャット・構造化レポート -->
+    <section class="pane-right">
+      <!-- AI検討室 / Web版対応 レポート切替 -->
+      <div class="coach-card">
+        <div class="tab-bar tab-bar-folder">
+          <button class="right-tab-btn active" data-rtab="chat" type="button">AI検討チャット (API直結)</button>
+          <button class="right-tab-btn" data-rtab="report" type="button">構造化レポート（Web版対応）</button>
+        </div>
+
+        <!-- タブ1: API直結チャット -->
+        <div id="rtab-chat" class="right-tab-panel active">
+          <details class="llm-config-box">
+            <summary>LLM接続設定 (Gemini / OpenAI / Anthropic / Ollama)</summary>
+            <div class="llm-config-grid">
+              <label>プロバイダ
+                <select id="llm-provider">
+                  <option value="gemini">Gemini</option>
+                  <option value="openai">OpenAI</option>
+                  <option value="anthropic">Anthropic Claude</option>
+                  <option value="openrouter">OpenRouter (Claude / Gemini / 無料モデル等)</option>
+                  <option value="openai_compat">ローカルLLM (Ollama / OpenAI互換)</option>
+                </select>
+              </label>
+              <label>モデル名
+                <input id="llm-model" type="text" placeholder="例: gemini-helium" />
+              </label>
+              <label>APIキー (ブラウザ内保持のみ)
+                <input id="llm-apikey" type="password" placeholder="未入力時は環境変数を使用" autocomplete="off" />
+              </label>
+              <label>Base URL (任意 / Ollama等)
+                <input id="llm-baseurl" type="text" placeholder="例: http://127.0.0.1:11434/v1" />
+              </label>
+            </div>
+            <label class="toggle-inline mt-4">
+              <input id="llm-save-key" type="checkbox" />
+              <span>APIキーをこのブラウザ(localStorage)に記憶する（※安全性のため環境変数での設定を推奨）</span>
+            </label>
+          </details>
+
+          <div class="quick-prompts">
+            <button class="chip chip-analyze" data-prompt="この局面の最善手について、なぜ有力なのか（重要な読み筋や盤面上の狙い）を最も大事なポイントに絞ってわかりやすく解説してください。">最善手の狙いは？</button>
+            <button class="chip chip-analyze" data-prompt="上位3候補（#1〜#3）それぞれの狙いと違いをすべて比較解説してください。手順前後で合流する筋があれば、分岐の違いも含めて教えてください。">3候補をすべて比較</button>
+            <button class="chip chip-what-if" data-prompt="指定した手と本譜（または最善手・次善手）で何が決定的に違うのか、最も重要な根拠（駒の損得・当たり・ピン・利き・玉の安全度など）に絞ってわかりやすく比較解説してください。">What-Ifを比較解説</button>
+            <button class="chip chip-review" data-prompt="この対局をまるごと振り返り、勝敗を分けた最大の分水嶺と各分岐の因果関係が繋がる物語としてわかりやすく解説してください。">1局を振り返って解説</button>
+          </div>
+
+          <div id="chat-messages" class="chat-messages">
+            <div class="chat-msg assistant">
+              <div class="chat-role">聞き手AI</div>
+              <div class="chat-body">盤面で駒を動かしたり「局面解析」「変化を比較」「1局感想戦」を実行してから質問してください。最新の解析レポートを自動で参照して解説します。APIキーなしで「構造化レポート（Web版対応）」タブから外部AIへ貼り付けることも可能です。</div>
+            </div>
+          </div>
+
+          <div class="chat-options-row">
+            <label class="toggle-inline" title="AIが解説途中で『もし相手が取ったら？』等の反事実変化を裏のUSIエンジンへ自動検証（最大3回・読み取り専用）">
+              <input id="chk-autonomous" type="checkbox" />
+              <span>自律検証 (AIがUSIを回す・最大3回)</span>
+            </label>
+          </div>
+
+          <div class="chat-input-row">
+            <textarea id="chat-input" rows="2" placeholder="盤面について質問を入力... (Ctrl+Enterで送信)"></textarea>
+            <div class="chat-btn-col">
+              <button id="btn-chat-send" class="btn btn-primary" type="button">送信</button>
+              <button id="btn-chat-cancel" class="btn btn-danger hidden" type="button">中止</button>
+              <button id="btn-chat-clear" class="btn btn-secondary btn-xs" type="button">履歴クリア</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- タブ2: Web版対応 構造化レポート -->
+        <div id="rtab-report" class="right-tab-panel">
+          <div class="report-toolbar">
+            <button id="btn-copy-with-prompt" class="btn btn-webcopy" type="button">解説依頼プロンプト付きコピー</button>
+            <button id="btn-copy-report" class="btn btn-secondary" type="button">生レポートのみコピー</button>
+            <label class="toggle-inline" title="Web版AIへ貼る際、本編の盤面解説とは別枠コラムとして戦型トレンド・対局者の局後コメント等のWeb検索補足を許可">
+              <input id="chk-web-search-col" type="checkbox" />
+              <span>Web検索コラム補足</span>
+            </label>
+          </div>
+          <div class="report-note">※画面と「生レポートのみコピー」はデータ本体のみです。Web版AIへ貼る際は「解説依頼プロンプト付きコピー」（AIルールを先頭へ自動付与）をご利用ください。</div>
+          <pre id="report-output" class="report-output">ここに解析・What-If・感想戦の構造化レポート（データ本体）が表示されます。</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- KIF 貼り付けモーダル -->
+  <div id="modal-kif" class="modal hidden">
+    <div class="modal-card">
+      <h3>KIFテキストを貼り付けて読込</h3>
+      <textarea id="kif-paste-area" rows="10" placeholder="KIF形式の棋譜テキストを貼り付けてください..."></textarea>
+      <div class="modal-actions">
+        <button id="btn-kif-load-submit" class="btn btn-primary" type="button">読み込む</button>
+        <button class="btn btn-secondary modal-close" type="button">キャンセル</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SFEN モーダル -->
+  <div id="modal-sfen" class="modal hidden">
+    <div class="modal-card">
+      <h3>SFEN 局面の読込 / コピー</h3>
+      <input id="sfen-input" type="text" class="input-full" placeholder="例: lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1" />
+      <div class="modal-actions">
+        <button id="btn-sfen-load" class="btn btn-primary" type="button">このSFENを読み込む</button>
+        <button id="btn-sfen-copy" class="btn btn-secondary" type="button">現在SFENをコピー</button>
+        <button class="btn btn-secondary modal-close" type="button">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- USI エンジン設定モーダル -->
+  <div id="modal-engine" class="modal hidden">
+    <div class="modal-card">
+      <h3>USI エンジン設定</h3>
+      <div class="form-stack">
+        <label>USI実行ファイルパス
+          <input id="eng-path" type="text" class="input-full" placeholder="例: C:\Shogi\YaneuraOu.exe" />
+        </label>
+        <div class="form-row-3">
+          <label>Threads
+            <input id="eng-threads" type="number" min="1" max="64" value="4" />
+          </label>
+          <label>USI_Hash (MB)
+            <input id="eng-hash" type="number" min="16" max="16384" value="256" />
+          </label>
+          <label>FV_SCALE (任意)
+            <input id="eng-fv" type="number" placeholder="既定" />
+          </label>
+        </div>
+        <label class="toggle-inline">
+          <input id="eng-save-local" type="checkbox" />
+          <span>shogi_local_config.json に保存する</span>
+        </label>
+        <div id="eng-modal-msg" class="modal-msg"></div>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-eng-apply" class="btn btn-primary" type="button">接続テスト＆適用</button>
+        <button class="btn btn-secondary modal-close" type="button">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 利用規約・免責事項モーダル -->
+  <div id="modal-terms" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
+    <div class="modal-card">
+      <h3 id="terms-modal-title">『棋響 (Kikyo)』利用規約・免責事項</h3>
+      <div class="terms-body">
+        <p>ご利用前に以下の内容をご確認ください。</p>
+        <ol class="terms-list">
+          <li><strong>無保証・免責 (AS-IS)</strong>：本ソフトウェアは現状有姿で提供されます。解析結果・AI解説の正確性や、本ソフトの利用によって生じた損害（API利用料金の発生・端末トラブル等）について、作者は一切の責任を負いません。</li>
+          <li><strong>ローカル専用</strong>：本ソフトは利用者のPC内部 (<code>127.0.0.1</code>) 専用です。外部ネットワークへの公開や共有サーバーとしての運用は行わないでください。</li>
+          <li><strong>将棋エンジン (USI)</strong>：本ソフトに将棋エンジン本体・評価関数は含まれません。利用者が用意するUSIエンジンは各配布元のライセンスに従い、信頼できるもののみ使用してください。</li>
+          <li><strong>外部 LLM API・APIキー</strong>：API直結機能を利用すると、解析レポートおよび質問文が選択した外部LLMプロバイダへ送信されます。API利用料や規約は利用者自身の責任で管理してください（APIキーはブラウザ保存よりOSの環境変数設定を推奨します）。</li>
+          <li><strong>ライセンス</strong>：MIT License — Copyright (c) 2026 phi-protocol-lab</li>
+        </ol>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-terms-accept" class="btn btn-primary" type="button">同意して始める</button>
+        <button id="btn-terms-close" class="btn btn-secondary hidden" type="button">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

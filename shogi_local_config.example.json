@@ -1,0 +1,7 @@
+{
+  "usi_engine_path": "C:\\path\\to\\YaneuraOu.exe",
+  "threads": 4,
+  "hash_mb": 256,
+  "fv_scale": null,
+  "options": {}
+}

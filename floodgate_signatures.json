@@ -1,0 +1,5505 @@
+{
+  "meta": {
+    "games_sampled": 300,
+    "total_samples": 20828,
+    "unique_signatures": 1099,
+    "max_frequency": 1636
+  },
+  "signatures": {
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1599,
+      "resonance": 0.977,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1636,
+      "resonance": 0.98,
+      "is_tactical": false
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1088,
+      "resonance": 0.934,
+      "is_tactical": false
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 220,
+      "resonance": 0.755,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 925,
+      "resonance": 0.916,
+      "is_tactical": false
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 421,
+      "resonance": 0.828,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 804,
+      "resonance": 0.9,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 113,
+      "resonance": 0.681,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 346,
+      "resonance": 0.806,
+      "is_tactical": false
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 414,
+      "resonance": 0.826,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 633,
+      "resonance": 0.874,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 375,
+      "resonance": 0.815,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 81,
+      "resonance": 0.644,
+      "is_tactical": false
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 43,
+      "resonance": 0.574,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 188,
+      "resonance": 0.738,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 51,
+      "resonance": 0.593,
+      "is_tactical": false
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 186,
+      "resonance": 0.737,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 67,
+      "resonance": 0.623,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 26,
+      "resonance": 0.52,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 349,
+      "resonance": 0.807,
+      "is_tactical": false
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 726,
+      "resonance": 0.889,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 102,
+      "resonance": 0.67,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 27,
+      "resonance": 0.524,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": false
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 147,
+      "resonance": 0.71,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 44,
+      "resonance": 0.577,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 259,
+      "resonance": 0.774,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 22,
+      "resonance": 0.502,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 482,
+      "resonance": 0.843,
+      "is_tactical": false
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 15,
+      "resonance": 0.461,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 67,
+      "resonance": 0.623,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 71,
+      "resonance": 0.63,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 36,
+      "resonance": 0.555,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 143,
+      "resonance": 0.707,
+      "is_tactical": false
+    },
+    "[DROP_FU]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 88,
+      "resonance": 0.653,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 181,
+      "resonance": 0.734,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 85,
+      "resonance": 0.65,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 215,
+      "resonance": 0.753,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 205,
+      "resonance": 0.748,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": false
+    },
+    "[DROP_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 36,
+      "resonance": 0.555,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 49,
+      "resonance": 0.589,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 146,
+      "resonance": 0.71,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 173,
+      "resonance": 0.729,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 373,
+      "resonance": 0.814,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 26,
+      "resonance": 0.52,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": false
+    },
+    "[DROP_KY]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 42,
+      "resonance": 0.572,
+      "is_tactical": false
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 32,
+      "resonance": 0.542,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": false
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 26,
+      "resonance": 0.52,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 265,
+      "resonance": 0.776,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 15,
+      "resonance": 0.461,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 74,
+      "resonance": 0.634,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 58,
+      "resonance": 0.607,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 30,
+      "resonance": 0.535,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 74,
+      "resonance": 0.634,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 22,
+      "resonance": 0.502,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 112,
+      "resonance": 0.68,
+      "is_tactical": false
+    },
+    "[DROP_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 57,
+      "resonance": 0.605,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 193,
+      "resonance": 0.741,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 30,
+      "resonance": 0.535,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 97,
+      "resonance": 0.664,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 129,
+      "resonance": 0.696,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 25,
+      "resonance": 0.515,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 37,
+      "resonance": 0.558,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 36,
+      "resonance": 0.555,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 51,
+      "resonance": 0.593,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 31,
+      "resonance": 0.539,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 102,
+      "resonance": 0.67,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": false
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 28,
+      "resonance": 0.528,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 42,
+      "resonance": 0.572,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 83,
+      "resonance": 0.647,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 34,
+      "resonance": 0.549,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 32,
+      "resonance": 0.542,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 36,
+      "resonance": 0.555,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 47,
+      "resonance": 0.584,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 25,
+      "resonance": 0.515,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 42,
+      "resonance": 0.572,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 31,
+      "resonance": 0.539,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 82,
+      "resonance": 0.646,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 32,
+      "resonance": 0.542,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 36,
+      "resonance": 0.555,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 73,
+      "resonance": 0.633,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 28,
+      "resonance": 0.528,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 26,
+      "resonance": 0.52,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 84,
+      "resonance": 0.648,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 28,
+      "resonance": 0.528,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 19,
+      "resonance": 0.486,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 42,
+      "resonance": 0.572,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 25,
+      "resonance": 0.515,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[DROP_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 73,
+      "resonance": 0.633,
+      "is_tactical": false
+    },
+    "[MOVE_NK]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 135,
+      "resonance": 0.701,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 17,
+      "resonance": 0.474,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 25,
+      "resonance": 0.515,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 26,
+      "resonance": 0.52,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 27,
+      "resonance": 0.524,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 45,
+      "resonance": 0.579,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 25,
+      "resonance": 0.515,
+      "is_tactical": false
+    },
+    "[DROP_FU]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 43,
+      "resonance": 0.574,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 34,
+      "resonance": 0.549,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 22,
+      "resonance": 0.502,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 102,
+      "resonance": 0.67,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": false
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 34,
+      "resonance": 0.549,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 17,
+      "resonance": 0.474,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 61,
+      "resonance": 0.613,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 34,
+      "resonance": 0.549,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 43,
+      "resonance": 0.574,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 15,
+      "resonance": 0.461,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 15,
+      "resonance": 0.461,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 47,
+      "resonance": 0.584,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 37,
+      "resonance": 0.558,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 17,
+      "resonance": 0.474,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 33,
+      "resonance": 0.545,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 36,
+      "resonance": 0.555,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": false
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 66,
+      "resonance": 0.622,
+      "is_tactical": false
+    },
+    "[DROP_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 21,
+      "resonance": 0.497,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 22,
+      "resonance": 0.502,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[DROP_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 27,
+      "resonance": 0.524,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NY]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": false
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": false
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 18,
+      "resonance": 0.48,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 15,
+      "resonance": 0.461,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:CHECK": {
+      "count": 17,
+      "resonance": 0.474,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 35,
+      "resonance": 0.552,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[DROP_KI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 35,
+      "resonance": 0.552,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 23,
+      "resonance": 0.506,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 14,
+      "resonance": 0.454,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[DROP_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[DROP_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": false
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:GI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:NY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 20,
+      "resonance": 0.491,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 12,
+      "resonance": 0.438,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 17,
+      "resonance": 0.474,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": false
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 16,
+      "resonance": 0.468,
+      "is_tactical": false
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": false
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 17,
+      "resonance": 0.474,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 9,
+      "resonance": 0.408,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": false
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:CHECK+FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KA KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 13,
+      "resonance": 0.446,
+      "is_tactical": false
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[FAVORABLE_CONTEST] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_NY]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NY]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 10,
+      "resonance": 0.419,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": false
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": false
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 11,
+      "resonance": 0.429,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": false
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[FAVORABLE_CONTEST] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": false
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:GI KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KA KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_ALONE] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": false
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:TO KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 5,
+      "resonance": 0.351,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:NK KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 8,
+      "resonance": 0.396,
+      "is_tactical": false
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 7,
+      "resonance": 0.383,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 6,
+      "resonance": 0.368,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_NK]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:FORK_KA+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NK]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[FAVORABLE_CONTEST] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[DROP_KY]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:KE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 4,
+      "resonance": 0.331,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[EQUAL_EXCHANGE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:FU KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KI KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KA KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_GI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[FAVORABLE_CONTEST] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[FAVORABLE_CONTEST] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:NONE KingRel:DISTANT Impact:FORK_KA+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_KA": {
+      "count": 3,
+      "resonance": 0.305,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KA KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:FORK_KA+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_HI]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_FU]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_KY]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY_PROMO]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:NY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SAFE_ALONE] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:TO KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KY]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_ALONE] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KI]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SAFE_ALONE] Cap:GI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SAFE_SUPPORTED] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_TO]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:NK KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NY]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:KI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[EQUAL_EXCHANGE] Cap:NONE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_NY]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE_PROMO]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ZONE Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[FAVORABLE_CONTEST] Cap:KE KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[FAVORABLE_CONTEST] Cap:FU KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SACRIFICE_OR_DANGER] Cap:NONE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KA]@[FAVORABLE_CONTEST] Cap:NONE KingRel:DISTANT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[EQUAL_EXCHANGE] Cap:KI KingRel:DISTANT Impact:CHECK+FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:KA KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_OU]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": false
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:GI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU_PROMO]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[SACRIFICE_OR_DANGER] Cap:KI KingRel:KING_ADJACENT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:FU KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:KA KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:CHECK": {
+      "count": 2,
+      "resonance": 0.273,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:FU KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:DISTANT Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_ALONE] Cap:KY KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[EQUAL_EXCHANGE] Cap:KE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SAFE_ALONE] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KY]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_SUPPORTED] Cap:KY KingRel:DISTANT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SAFE_SUPPORTED] Cap:NONE KingRel:DISTANT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[DROP_KE]@[FAVORABLE_CONTEST] Cap:NONE KingRel:KING_ZONE Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": false
+    },
+    "[DROP_KE]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ZONE Impact:CHECK+FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_FU]@[SAFE_ALONE] Cap:HI KingRel:KING_ZONE Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SAFE_SUPPORTED] Cap:NONE KingRel:KING_ZONE Impact:FORK_HI": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[SACRIFICE_OR_DANGER] Cap:HI KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_HI]@[SACRIFICE_OR_DANGER] Cap:GI KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:FU KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KA]@[EQUAL_EXCHANGE] Cap:NONE KingRel:KING_ADJACENT Impact:CHECK": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KI]@[EQUAL_EXCHANGE] Cap:KY KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_KE]@[SACRIFICE_OR_DANGER] Cap:KY KingRel:KING_ADJACENT Impact:POSITIONAL": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    },
+    "[MOVE_GI]@[EQUAL_EXCHANGE] Cap:KE KingRel:DISTANT Impact:FORK_KA": {
+      "count": 1,
+      "resonance": 0.228,
+      "is_tactical": true
+    }
+  }
+}
