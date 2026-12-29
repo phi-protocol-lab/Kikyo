@@ -290,11 +290,12 @@ body {
   background: var(--panel-alt);
   border: 1px solid var(--border);
   border-radius: 6px;
-  padding: 6px 10px;
+  padding: 0 10px;
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-height: 40px;
+  gap: 8px;
+  height: 40px;
+  flex-shrink: 0;
 }
 
 .hand-title {
@@ -305,8 +306,27 @@ body {
 
 .hand-pieces {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.hand-pieces::-webkit-scrollbar {
+  display: none;
+}
+
+.hand-empty {
+  color: var(--muted);
+  font-size: 12px;
+  padding: 0;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .hand-piece-btn {
@@ -314,9 +334,16 @@ body {
   color: #1c1917;
   border: 1px solid #8c6239;
   border-radius: 4px;
-  padding: 2px 7px;
+  height: 26px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 12.5px;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
 }
 

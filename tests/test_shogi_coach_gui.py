@@ -1218,6 +1218,49 @@ class TestAutonomousAgentLoop(unittest.TestCase):
         self.assertIn("比較対象(vs)が非合法", steps[0]["summary"])
         svc.close()
 
+    def test_hand_panel_fixed_height_and_docs_note_links(self) -> None:
+        """持駒台の高さ固定(0pxレイアウトシフト)およびnote記事・和風バナーリンクの契約検証"""
+        import re
+
+        static_dir = REPO_ROOT / "coach_gui" / "static"
+        css_text = (static_dir / "style.css").read_text(encoding="utf-8")
+        bv_js = (static_dir / "js" / "board_view.js").read_text(encoding="utf-8")
+
+        m_panel = re.search(r"\.hand-panel\s*\{([^}]*)\}", css_text)
+        self.assertIsNotNone(m_panel)
+        panel_body = m_panel.group(1) if m_panel else ""
+        self.assertIn("height: 40px;", panel_body)
+        self.assertNotIn("min-height:", panel_body)
+        self.assertIn("flex-shrink: 0;", panel_body)
+
+        m_pieces = re.search(r"\.hand-pieces\s*\{([^}]*)\}", css_text)
+        self.assertIsNotNone(m_pieces)
+        pieces_body = m_pieces.group(1) if m_pieces else ""
+        self.assertIn("flex-wrap: nowrap;", pieces_body)
+        self.assertIn("height: 100%;", pieces_body)
+
+        m_empty = re.search(r"\.hand-empty\s*\{([^}]*)\}", css_text)
+        self.assertIsNotNone(m_empty)
+        empty_body = m_empty.group(1) if m_empty else ""
+        self.assertIn("padding: 0;", empty_body)
+        self.assertIn("line-height: 1;", empty_body)
+
+        self.assertIn('sp.className = "hand-empty";', bv_js)
+        self.assertNotIn('sp.className = "empty-note";', bv_js)
+
+        note_url = "https://note.com/phi_protocol_lab/n/n7960f13a1af5"
+        readme_path = REPO_ROOT / "KIKYO_README.md"
+        if not readme_path.exists():
+            readme_path = REPO_ROOT / "README.md"
+        readme_text = readme_path.read_text(encoding="utf-8")
+        self.assertIn(note_url, readme_text)
+        banner_rel = "docs/images/kikyo_title_banner_wafu_1280x670.png"
+        self.assertIn(banner_rel, readme_text)
+        self.assertTrue((REPO_ROOT / banner_rel).is_file(), f"バナー画像が存在しません: {banner_rel}")
+
+        guide_text = (REPO_ROOT / "docs" / "KIKYO_USER_GUIDE.md").read_text(encoding="utf-8")
+        self.assertIn(note_url, guide_text)
+
 
 if __name__ == "__main__":
     unittest.main()

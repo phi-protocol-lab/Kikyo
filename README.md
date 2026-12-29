@@ -1,7 +1,11 @@
 # 棋響 (Kikyo) — 対話型・将棋検討室 技術説明書
 
+![棋響 (Kikyo) — 対話型・将棋検討室](docs/images/kikyo_title_banner_wafu_1280x670.png)
+
 > **人間の気づき × LLM の言葉 × 将棋 AI の計算**  
 > Python 標準ライブラリのみ（ゼロ依存・`pip install` 不要）で動作する、ローカル Web GUI ＆ CLI 将棋検討・感想戦コーチ。
+>
+> 📖 **はじめての方・画像付き解説**: [公式紹介記事・操作ガイド（note）](https://note.com/phi_protocol_lab/n/n7960f13a1af5) ／ [取扱説明書](docs/KIKYO_USER_GUIDE.md)
 
 ---
 
@@ -55,7 +59,7 @@ flowchart LR
 
 | 使い方 | 対象ユーザー | 特徴 |
 | :--- | :--- | :--- |
-| **① 手軽・無料 (`Kikyo.exe` ＋ Web 版 AI)** | Python なし・一般ユーザー | GitHub の **Releases** から `Kikyo-win64.zip` を解凍して `Kikyo.exe` を起動。「解説依頼プロンプト付きコピー」で普段の Web 版 Gemini / ChatGPT / Claude へ貼り付け（API キー不要）。詳細は [取扱説明書](docs/KIKYO_USER_GUIDE.md)。 |
+| **① 手軽・無料 (`Kikyo.exe` ＋ Web 版 AI)** | Python なし・一般ユーザー | GitHub の **Releases** から `Kikyo-win64.zip` を解凍して `Kikyo.exe` を起動。「解説依頼プロンプト付きコピー」で普段の Web 版 Gemini / ChatGPT / Claude へ貼り付け（API キー不要）。詳細は [取扱説明書](docs/KIKYO_USER_GUIDE.md) ／ [画像付き紹介記事（note）](https://note.com/phi_protocol_lab/n/n7960f13a1af5)。 |
 | **② GUI 完結 (`Kikyo.exe` / `.py` ＋ API 自律検証)** | 画面内で対話したい方 | ブラウザ内チャットから API 直結で質問。自律検証 ON にすると、AI 自身が裏の USI を最大 3 回自動実行して反事実検証しながら回答します。 |
 | **③ 最大パワー・研究モード (`.py` × AI エージェント)** | AI エージェント利用者・研究用途 | Antigravity 等のコーディング AI エージェント環境で本リポジトリ（`.py` 一式）を開き、人間と AI エージェントが共同作業しながら `shogi_coach.py`（`what-if` / `analyze` / `review`）を自在に回すことで、回数制限のない深掘り検証や仮想盤面の制御実験（神 AI の謎手解明）まで行えます。 |
 

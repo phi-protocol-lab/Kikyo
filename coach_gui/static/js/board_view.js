@@ -102,7 +102,7 @@ function renderHandList(uiState, container, items, side, currentTurn, onBoardRed
   container.textContent = "";
   if (!items.length) {
     const sp = document.createElement("span");
-    sp.className = "empty-note";
+    sp.className = "hand-empty";
     sp.textContent = "なし";
     container.appendChild(sp);
     return;
